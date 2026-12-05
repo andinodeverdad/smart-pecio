@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the games, apps, and tools from pablocodes.">
+  <meta name="theme-color" content="#f7f4eb">
+  <title>pablocodes</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f7f4eb;
+      color: #212924;
+      font-family: system-ui, sans-serif;
+    }
+    main { width: min(66rem, calc(100% - 3rem)); margin: 0 auto; padding: clamp(2.5rem, 8vw, 6rem) 0; }
+    header { border-top: 2px solid; padding: 1.5rem 0 2rem; }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 11vw, 7.5rem);
+      font-weight: 850;
+      letter-spacing: -.078em;
+      line-height: 1;
+    }
+    header p { margin: .9rem 0 0; font-size: 1.125rem; }
+    ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    li:nth-child(1) { --tile: #cde3c5; }
+    li:nth-child(2) { --tile: #f6d998; }
+    li:nth-child(3) { --tile: #f2cae1; }
+    li:nth-child(4) { --tile: #cbdaf3; }
+    a {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 13rem;
+      padding: clamp(1rem, 3vw, 1.75rem);
+      border: 1px solid #212924;
+      border-radius: 1rem;
+      background: var(--tile);
+      color: inherit;
+      text-decoration: none;
+    }
+    a:hover h2, a:focus-visible h2 { text-decoration: underline; text-underline-offset: .16em; }
+    a:focus-visible { outline: 3px solid #212924; outline-offset: 4px; }
+    .symbols { display: flex; justify-content: space-between; align-items: start; margin-bottom: 1.2rem; }
+    .icon { font-size: 2.25rem; line-height: 1; }
+    .arrow { font-size: 1.35rem; line-height: 1; }
+    h2 { margin: auto 0 0; font-size: clamp(1.4rem, 4vw, 2rem); letter-spacing: -.04em; line-height: 1.15; }
+    li p { margin: .5rem 0 0; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>pablocodes</h1>
+      <p>Games, apps, and tools.</p>
+    </header>
+    <ul>
+      <li>
+        <a href="https://andinodeverdad.github.io/ajedrez-sprouts/" aria-labelledby="ajedrez">
+          <span class="symbols" aria-hidden="true"><span class="icon">♞</span><span class="arrow">↗</span></span>
+          <h2 id="ajedrez">Ajedrez Sprouts</h2>
+          <p>Learn and play chess.</p>
+        </a>
+      </li>
+      <li>
+        <a href="https://andinodeverdad.github.io/perrodoku/" aria-labelledby="perrodoku">
+          <span class="symbols" aria-hidden="true"><span class="icon">🐾</span><span class="arrow">↗</span></span>
+          <h2 id="perrodoku">Perrodoku</h2>
+          <p>Sudoku with six sleepy dogs.</p>
+        </a>
+      </li>
+      <li>
+        <a href="https://andinodeverdad.github.io/smart-pecio/" aria-labelledby="pecio">
+          <span class="symbols" aria-hidden="true"><span class="icon">✦</span><span class="arrow">↗</span></span>
+          <h2 id="pecio">Smart Pecio</h2>
+          <p>Patterns, counting, and shape puzzles for little learners.</p>
+        </a>
+      </li>
+      <li>
+        <a href="https://andinodeverdad.github.io/ratito_quito/" aria-labelledby="quito">
+          <span class="symbols" aria-hidden="true"><span class="icon">⛰</span><span class="arrow">↗</span></span>
+          <h2 id="quito">Un ratito en Quito</h2>
+          <p>Untimed memory and logic games inspired by Quito.</p>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
